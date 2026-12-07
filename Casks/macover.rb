@@ -16,6 +16,7 @@ cask "macover" do
   depends_on arch: :arm64
 
   app "MacOver.app"
+  binary "#{appdir}/MacOver.app/Contents/MacOS/macover-cli", target: "macover"
 
   zap trash: [
     "~/Library/Application Support/MacOver",
