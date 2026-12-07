@@ -1,6 +1,6 @@
 cask "macover" do
-  version "1.2.1"
-  sha256 "01a3b811b17a248cd97e23d0c9c9a67c65377b0341f43dc3978a08ccaa23d471"
+  version "1.2.2"
+  sha256 "ffb00151e3af5da4262421f4e12be62d3595cb348eb86d6467362e2ec9742966"
 
   url "https://github.com/MakeDieOrz/MacOver/releases/download/v#{version}/MacOver_v#{version}.dmg"
   name "MacOver"
