@@ -11,6 +11,7 @@ Official Homebrew tap for [MacOver](https://github.com/MakeDieOrz/MacOver).
 
 ```sh
 brew tap MakeDieOrz/tap
+brew trust --cask MakeDieOrz/tap/macover   # Required on Homebrew 7+
 brew install --cask MakeDieOrz/tap/macover
 ```
 
