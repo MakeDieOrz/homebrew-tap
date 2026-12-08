@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>MacOver Updates</title>
+    <item>
+      <title>MacOver 1.3.0-alpha1</title>
+      <pubDate>Tue, 08 Dec 2026 01:56:24 +0000</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>1.3.0-alpha1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/MakeDieOrz/MacOver/releases/download/v1.3.0-alpha1/MacOver_v1.3.0-alpha1.dmg" length="22319578" type="application/octet-stream" sparkle:edSignature="uJMq+vhq8fXMt9/+UjWhlKGE8tzWbqM6E72kVWXr/h/RXCLzmjs7KJaHr2t2iPxdnIwrPqtgUwLYVRtHZAm+Cw==" />
+      <sparkle:channel>prerelease</sparkle:channel>
+    </item>
+  </channel>
+</rss>
