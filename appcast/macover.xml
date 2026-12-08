@@ -3,6 +3,15 @@
   <channel>
     <title>MacOver Updates</title>
     <item>
+      <title>MacOver 1.3.0-alpha2</title>
+      <pubDate>Tue, 08 Dec 2026 10:11:24 +0000</pubDate>
+      <sparkle:version>135</sparkle:version>
+      <sparkle:shortVersionString>1.3.0-alpha2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/MakeDieOrz/MacOver/releases/download/v1.3.0-alpha2/MacOver_v1.3.0-alpha2.dmg" length="22421083" type="application/octet-stream" sparkle:edSignature="GanxzDAxRtHc4I3yTSxp0+JgwD4OFwh5BbL/mlxwQqDnE4anrL+BSxMKjuCFbF5Y4S+kaN1JgmJkFfVfBrk9AQ==" />
+      <sparkle:channel>prerelease</sparkle:channel>
+    </item>
+    <item>
       <title>MacOver 1.3.0-alpha1</title>
       <pubDate>Tue, 08 Dec 2026 01:56:24 +0000</pubDate>
       <sparkle:version>134</sparkle:version>
