@@ -17,27 +17,6 @@ cask "sillicon" do
   app "Sillicon.app"
   binary "#{appdir}/Sillicon.app/Contents/MacOS/sillicon-cli"
 
-  postflight do
-    app_path = "#{appdir}/Sillicon.app"
-    cli = "#{app_path}/Contents/MacOS/sillicon-cli"
-    next unless File.executable?(cli)
-
-    identities = system_command(
-      "/usr/bin/security",
-      args:         ["find-identity", "-v", "-p", "codesigning"],
-      print_stderr: false,
-      must_succeed: false,
-    )
-    has_local_signer = identities&.success? && identities.stdout.lines.any? do |line|
-      !line.include?("CSSMERR_TP_") && line.match?(/"(MakeDieOrz|MacOver) Local Signer"/)
-    end
-    next unless has_local_signer
-
-    system_command "/usr/bin/xattr", args: ["-cr", app_path], print_stderr: false, must_succeed: false
-    system_command cli, args: ["local-sign", "apply", "--app", app_path, "--quiet"],
-                   print_stderr: false, must_succeed: false
-  end
-
   zap trash: [
     "~/Library/Application Support/Sillicon",
     "~/Library/Application Support/sillicon",
